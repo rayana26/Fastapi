@@ -4,7 +4,7 @@ from myproject.api import users, review, category, subcategory, product,product_
 from myproject.admin.setup import setup_admin
 
 
-shop_app = FastAPI(debug=True)
+shop_app = FastAPI(debug=True, title="Store Project")
 shop_app.include_router(users.user_router)
 shop_app.include_router(subcategory.subcategory_router)
 shop_app.include_router(review.review_router)
